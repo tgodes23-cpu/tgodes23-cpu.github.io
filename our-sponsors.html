@@ -88,6 +88,9 @@
 /* 44 px tap height for the short stand-alone links: vertical padding on an inline link grows the tap area without moving anything. Keep them inline: inline-block broke the masked arrow on iPhone Safari (12/11). */
 html body#Body .mu .title-link, html body#Body .mu .strip-head a, html body#Body .mu p > a[href="volunteer.html#coach"]:only-child,
 html body#Body .mu span > a[href^="mailto:"]:only-child{padding-block:12px}
+/* sign-up title arrow: two-line chevron in a fixed box (the masked version drew a maroon bracket on iPhone Safari, 12/11) */
+html body#Body .mu .title-link::after{content:"";display:inline-block;width:.38em;height:.38em;padding:0;margin:0 0 0 .3em;
+  border:solid currentColor;border-width:.13em .13em 0 0;background:none;-webkit-mask:none;mask:none;transform:rotate(45deg);vertical-align:.14em}
 /* small labels up to 14 px */
 html body#Body .mu .reg-status, html body#Body .mu .signup-head .reg-status, html body#Body .mu .tier-flag, html body#Body .mu .lvl, html body#Body .mu .mock-tag{font-size:14px}
 </style>
