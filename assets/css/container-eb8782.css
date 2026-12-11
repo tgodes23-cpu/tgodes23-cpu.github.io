@@ -1,0 +1,10 @@
+/* Container CSS */
+/********************************************************************/
+.dtContainer							{ padding: 0 0 30px 0; }
+.dtContainer h2.head						{ color: #fff; font-weight: 700; font-family: 'Roboto', sans-serif;  font-size: 18px; line-height: 22px;
+										display: block;  text-decoration: none;  padding: 14px 33px; text-transform: uppercase; width:auto;}
+.dtContainer .dtContent					{ background: #fff; padding: 12px; }
+
+@media (max-width: 768px) {
+	.portland-timbers-camps .dtContainer h2.head				{text-align: center;}
+}
