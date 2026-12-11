@@ -85,9 +85,9 @@
 #Body .mu .to-top::before{content:"";width:9px;height:9px;margin-top:4px;border:solid currentColor;border-width:2.5px 0 0 2.5px;transform:rotate(45deg)}
 #Body .mu .to-top:focus-visible{outline:3px solid #601929;outline-offset:2px}
 @media (min-width:769px){#Body .mu .to-top-track{display:none}}
-/* 44 px tap height for the short stand-alone links; padding is cancelled by margin, so nothing moves */
+/* 44 px tap height for the short stand-alone links: vertical padding on an inline link grows the tap area without moving anything. Keep them inline: inline-block broke the masked arrow on iPhone Safari (12/11). */
 html body#Body .mu .title-link, html body#Body .mu .strip-head a, html body#Body .mu p > a[href="volunteer.html#coach"]:only-child,
-html body#Body .mu span > a[href^="mailto:"]:only-child{display:inline-block;padding-block:12px;margin-block:-12px}
+html body#Body .mu span > a[href^="mailto:"]:only-child{padding-block:12px}
 /* small labels up to 14 px */
 html body#Body .mu .reg-status, html body#Body .mu .signup-head .reg-status, html body#Body .mu .tier-flag, html body#Body .mu .lvl, html body#Body .mu .mock-tag{font-size:14px}
 </style>
